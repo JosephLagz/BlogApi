@@ -120,3 +120,7 @@ func CreatePost(w http.ResponseWriter, r *http.Request) {
 	w.WriteHeader(http.StatusOK)
 	fmt.Fprintln(w, "Post created successfully")
 }
+
+func GetPostByID(w http.ResponseWriter , r *http.Request) {
+
+}
